@@ -1,0 +1,17 @@
+name: ProjectName.ModuleName Nuget
+on:
+  push:
+    paths:
+      - 'OutputPath/**'
+      - '.github/workflows/module-name-nuget.yml'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    name: Pack & Publish nuget
+    runs-on: ubuntu-latest
+    steps:
+      - uses: astorDev/versy/calver/nuget@main
+        with:
+          project: OutputPath/ProjectName.ModuleName
+          nuget-api-key: ${{ secrets.NUGET_API_KEY }}
