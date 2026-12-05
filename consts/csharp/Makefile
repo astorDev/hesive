@@ -1,5 +1,5 @@
-NAME ?= constantize
-FOLDER ?= ~/.agents/skills/
+NAME ?= constantize-csharp
+FOLDER ?= ~/.agents/skills
 
 install:
 	mkdir -p $(FOLDER)/$(NAME)
