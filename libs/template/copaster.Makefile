@@ -1,6 +1,7 @@
 in-output:
-	replace --all-cases ProjectName $(PROJECT)
-	replace --all-cases ModuleName $(MODULE)
+	replace ProjectName $(PROJECT)
+	replace ModuleName $(MODULE)
+	replace module-name `kebabed $(MODULE)`
 	rm -rf copaster.Makefile
 
 in-caller:
